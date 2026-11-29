@@ -142,7 +142,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 强大的AI提示词优化工具，支持多种主流大语言模型
 
-<kbd>2.17.0-beta.5</kbd> • [官网链接](https://github.com/arch3rPro/Prompt-Optimizer)
+<kbd>2.17.2</kbd> • [官网链接](https://github.com/arch3rPro/Prompt-Optimizer)
 
 </td>
 </tr>
@@ -253,7 +253,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔍 开源无广告元搜索引擎，保护隐私无追踪，支持自建部署
 
-<kbd>2026.11.26-b5605b8f2</kbd> • [官网链接](https://docs.searxng.org/)
+<kbd>2026.11.28-d96f0ec9b</kbd> • [官网链接](https://docs.searxng.org/)
 
 </td>
 <td width="33%" align="center">
@@ -323,7 +323,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🤖 AI驱动的图表创建工具
 
-<kbd>0.5.1</kbd> • [官网链接](https://next-ai-drawio.jiang.jp/)
+<kbd>0.5.2</kbd> • [官网链接](https://next-ai-drawio.jiang.jp/)
 
 </td>
 <td width="33%" align="center">
@@ -364,7 +364,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 多 Agent 统一 AI 网关，任意模型给任意 AI 编程工具，支持复用订阅账号
 
-<kbd>0.1.4985</kbd> • [官网链接](https://usemagpie.ai)
+<kbd>0.1.5057</kbd> • [官网链接](https://usemagpie.ai)
 
 </td>
 </tr>
@@ -422,7 +422,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🍥 AI API 网关平台，支持订阅配额分发、API Key 管理、计费和负载均衡
 
-<kbd>0.2.25</kbd> • [官网链接](https://sub2api.org)
+<kbd>0.2.26</kbd> • [官网链接](https://sub2api.org)
 
 </td>
 <td width="33%" align="center">
@@ -683,6 +683,18 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 <kbd>1.0.4</kbd> • [官网链接](https://github.com/TencentCloud/TencentDB-Agent-Memory)
 
 </td>
+<td width="33%" align="center">
+
+<a href="./apps/aihot/README.md">
+<img src="./apps/aihot/logo.png" width="60" height="60" alt="MyHOT 模板图标">
+<br><b>AIHOT</b>
+</a>
+
+📰 行业热点聚合与 AI 日报网站框架，使用自建镜像
+
+<kbd>latest</kbd> • [官网链接](https://github.com/KKKKhazix/AIHOT)
+
+</td>
 </tr>
 </table>
 
@@ -826,7 +838,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 免费的GPT-4和其他大语言模型API接口
 
-<kbd>8.9.7-armv7</kbd> • [官网链接](https://github.com/xtekky/gpt4free)
+<kbd>8.9.8-armv7</kbd> • [官网链接](https://github.com/xtekky/gpt4free)
 
 </td>
 <td width="33%" align="center">
@@ -1034,7 +1046,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🧡 万物皆可 RSS，开源自托管 RSS 内容聚合器，内置 Redis 缓存
 
-<kbd>chromium-bundled-2026-11-27</kbd> • [官网链接](https://docs.rsshub.app/)
+<kbd>chromium-bundled-2026-11-28</kbd> • [官网链接](https://docs.rsshub.app/)
 
 </td>
 <td width="33%" align="center">
@@ -1317,7 +1329,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 📊 开源轻量易用的服务器监控运维工具
 
-<kbd>2.8.0</kbd> • [官网链接](https://github.com/naiba/nezha/)
+<kbd>2.8.2</kbd> • [官网链接](https://github.com/naiba/nezha/)
 
 </td>
 <td width="33%" align="center">
@@ -1399,7 +1411,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 📊 开源 all-in-one 数据洞察中心，集成网站分析、服务监控、服务器状态监控
 
-<kbd>1.34.7</kbd> • [官网链接](https://tianji.msgbyte.com/)
+<kbd>1.34.8</kbd> • [官网链接](https://tianji.msgbyte.com/)
 
 </td>
 <td width="33%" align="center">
@@ -1423,7 +1435,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🔒 Docker socket代理，支持访问规则限制和权限控制
 
-<kbd>3.4.8</kbd> • [官网链接](https://github.com/Tecnativa/docker-socket-proxy)
+<kbd>3.4.9</kbd> • [官网链接](https://github.com/Tecnativa/docker-socket-proxy)
 
 </td>
 </tr>
