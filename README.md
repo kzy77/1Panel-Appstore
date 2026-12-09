@@ -142,7 +142,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 强大的AI提示词优化工具，支持多种主流大语言模型
 
-<kbd>2.18.1</kbd> • [官网链接](https://github.com/arch3rPro/Prompt-Optimizer)
+<kbd>2.19.0</kbd> • [官网链接](https://github.com/arch3rPro/Prompt-Optimizer)
 
 </td>
 </tr>
@@ -306,7 +306,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔄 n8n汉化版，具有原生AI能力的Fair-code工作流自动化平台
 
-<kbd>3.5.4</kbd> • [官网链接](https://n8n.io/)
+<kbd>3.6.0</kbd> • [官网链接](https://n8n.io/)
 
 </td>
 </tr>
@@ -364,7 +364,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 多 Agent 统一 AI 网关，任意模型给任意 AI 编程工具，支持复用订阅账号
 
-<kbd>0.1.5910</kbd> • [官网链接](https://usemagpie.ai)
+<kbd>0.1.5973</kbd> • [官网链接](https://usemagpie.ai)
 
 </td>
 </tr>
@@ -586,7 +586,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔌 MCP 服务器统一管理中心
 
-<kbd>1.3.8</kbd> • [官网链接](https://docs.mcphub.app)
+<kbd>1.3.9</kbd> • [官网链接](https://docs.mcphub.app)
 
 </td>
 <td width="33%" align="center">
@@ -639,7 +639,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔍 通过 SearXNG 为 AI 助手提供私有网络搜索的 MCP 服务器
 
-<kbd>2.12.0</kbd> • [官网链接](https://github.com/ihor-sokoliuk/mcp-searxng)
+<kbd>2.13.0</kbd> • [官网链接](https://github.com/ihor-sokoliuk/mcp-searxng)
 
 </td>
 <td width="33%" align="center">
@@ -1046,7 +1046,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🧡 万物皆可 RSS，开源自托管 RSS 内容聚合器，内置 Redis 缓存
 
-<kbd>chromium-bundled-2026-12-07</kbd> • [官网链接](https://docs.rsshub.app/)
+<kbd>chromium-bundled-2026-12-08</kbd> • [官网链接](https://docs.rsshub.app/)
 
 </td>
 <td width="33%" align="center">
@@ -1240,7 +1240,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🖼️ 高效云存储和图床平台管理工具
 
-<kbd>3.0.2</kbd> • [官网链接](https://github.com/Kuingsmile/PicList)
+<kbd>3.2.0</kbd> • [官网链接](https://github.com/Kuingsmile/PicList)
 
 </td>
 </tr>
@@ -1796,7 +1796,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🤖 把 issue 指派给 AI Agent 的自托管协作工作台
 
-<kbd>0.14.1</kbd> • [官网链接](https://github.com/multica-ai/multica)
+<kbd>0.14.2</kbd> • [官网链接](https://github.com/multica-ai/multica)
 
 </td>
 </tr>
