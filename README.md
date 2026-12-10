@@ -61,19 +61,17 @@ echo "应用商店数据已更新"
 
 ```
 skills/
-├── SKILL.md              # 1Panel App Builder 技能定义
-├── README.md             # 使用文档
-├── templates/            # 配置模板
-│   ├── data.yml.tpl      # 应用元数据模板
-│   └── docker-compose.yml.tpl # 编排文件模板
-├── scripts/              # 工具脚本
-│   ├── generate-app.sh   # 主生成脚本
-│   ├── download-icon.sh  # 图标下载工具
-│   └── validate-app.sh   # 配置验证工具
-├── references/           # 参考示例
-│   └── 1panel-examples.md
-└── examples/             # 使用示例
-    └── example-usage.md
+├── README.md                 # Skill 索引与安装方式
+├── 1panel-devops/            # 面板连接、巡检与运维（见目录内 README.md）
+└── 1panel-app-builder/
+    ├── SKILL.md              # 技能定义
+    ├── README.md             # 使用文档
+    ├── scripts/              # 生成应用、下载图标、校验应用
+    ├── templates/            # 配置模板
+    ├── references/           # 打包参考
+    ├── examples/             # 使用示例
+    ├── evals/                # 技能使用场景
+    └── tests/                # 脚本测试
 ```
 
 #### 💡 使用示例
@@ -282,7 +280,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔮 强大的AI应用构建平台，可视化设计AI驱动的工作流和代理
 
-<kbd>1.13.5</kbd> • [官网链接](https://langflow.org/)
+<kbd>1.14.0</kbd> • [官网链接](https://langflow.org/)
 
 </td>
 <td width="33%" align="center">
@@ -294,7 +292,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔧 使用OpenAI格式统一调用所有LLM API，支持多种云服务商
 
-<kbd>1.112.3</kbd> • [官网链接](https://github.com/BerriAI/litellm)
+<kbd>1.113.0</kbd> • [官网链接](https://github.com/BerriAI/litellm)
 
 </td>
 <td width="33%" align="center">
@@ -364,7 +362,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 多 Agent 统一 AI 网关，任意模型给任意 AI 编程工具，支持复用订阅账号
 
-<kbd>0.1.5973</kbd> • [官网链接](https://usemagpie.ai)
+<kbd>0.1.6061</kbd> • [官网链接](https://usemagpie.ai)
 
 </td>
 </tr>
@@ -463,7 +461,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 免费 AI 路由器和 Token 节省工具
 
-<kbd>0.5.128</kbd> • [官网链接](https://9router.com)
+<kbd>0.5.131</kbd> • [官网链接](https://9router.com)
 
 </td>
 <td width="33%" align="center">
@@ -586,7 +584,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔌 MCP 服务器统一管理中心
 
-<kbd>1.3.9</kbd> • [官网链接](https://docs.mcphub.app)
+<kbd>1.3.10</kbd> • [官网链接](https://docs.mcphub.app)
 
 </td>
 <td width="33%" align="center">
@@ -1046,7 +1044,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🧡 万物皆可 RSS，开源自托管 RSS 内容聚合器，内置 Redis 缓存
 
-<kbd>chromium-bundled-2026-12-08</kbd> • [官网链接](https://docs.rsshub.app/)
+<kbd>chromium-bundled-2026-12-09</kbd> • [官网链接](https://docs.rsshub.app/)
 
 </td>
 <td width="33%" align="center">
@@ -1329,7 +1327,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 📊 开源轻量易用的服务器监控运维工具
 
-<kbd>2.11.1</kbd> • [官网链接](https://github.com/naiba/nezha/)
+<kbd>2.11.2</kbd> • [官网链接](https://github.com/naiba/nezha/)
 
 </td>
 <td width="33%" align="center">
@@ -1796,7 +1794,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🤖 把 issue 指派给 AI Agent 的自托管协作工作台
 
-<kbd>0.14.2</kbd> • [官网链接](https://github.com/multica-ai/multica)
+<kbd>0.14.3</kbd> • [官网链接](https://github.com/multica-ai/multica)
 
 </td>
 </tr>
