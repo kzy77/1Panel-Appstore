@@ -130,7 +130,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 💬 开源 AI 智能体协作平台（服务端数据库版）
 
-<kbd>2.3.9</kbd> • [官网链接](https://github.com/lobehub/lobehub)
+<kbd>2.3.10</kbd> • [官网链接](https://github.com/lobehub/lobehub)
 
 </td>
 <td width="33%" align="center">
@@ -265,7 +265,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔍 开源无广告元搜索引擎，保护隐私无追踪，支持自建部署
 
-<kbd>2026.12.16-8394d4f5b</kbd> • [官网链接](https://docs.searxng.org/)
+<kbd>2026.12.18-d370bd309</kbd> • [官网链接](https://docs.searxng.org/)
 
 </td>
 <td width="33%" align="center">
@@ -306,7 +306,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔧 使用OpenAI格式统一调用所有LLM API，支持多种云服务商
 
-<kbd>1.114.0</kbd> • [官网链接](https://github.com/BerriAI/litellm)
+<kbd>1.114.1</kbd> • [官网链接](https://github.com/BerriAI/litellm)
 
 </td>
 <td width="33%" align="center">
@@ -318,7 +318,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔄 n8n汉化版，具有原生AI能力的Fair-code工作流自动化平台
 
-<kbd>3.7.2</kbd> • [官网链接](https://n8n.io/)
+<kbd>3.7.4</kbd> • [官网链接](https://n8n.io/)
 
 </td>
 </tr>
@@ -376,7 +376,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 多 Agent 统一 AI 网关，任意模型给任意 AI 编程工具，支持复用订阅账号
 
-<kbd>0.1.6651</kbd> • [官网链接](https://usemagpie.ai)
+<kbd>0.1.6700</kbd> • [官网链接](https://usemagpie.ai)
 
 </td>
 </tr>
@@ -417,7 +417,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🧠 DeepSeek 开源智能体开发环境
 
-<kbd>0.3.0-rc.3</kbd> • [官网链接](https://github.com/deepseek-ai/deepseek-harness)
+<kbd>0.3.0-rc.4</kbd> • [官网链接](https://github.com/deepseek-ai/deepseek-harness)
 
 </td>
 </tr>
@@ -540,7 +540,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🤖 AI Agent工作空间，支持多LLM提供商和MCP集成
 
-<kbd>0.16.4</kbd> • [官网链接](https://github.com/lukilabs/craft-agents-oss)
+<kbd>0.16.5</kbd> • [官网链接](https://github.com/lukilabs/craft-agents-oss)
 
 </td>
 </tr>
@@ -1028,7 +1028,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 开源Airtable替代品，将任何数据库转换为智能电子表格
 
-<kbd>2026.11.0</kbd> • [官网链接](https://github.com/nocodb/nocodb)
+<kbd>2026.12.0</kbd> • [官网链接](https://github.com/nocodb/nocodb)
 
 </td>
 <td width="33%" align="center">
@@ -1058,7 +1058,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🧡 万物皆可 RSS，开源自托管 RSS 内容聚合器，内置 Redis 缓存
 
-<kbd>chromium-bundled-2026-12-17</kbd> • [官网链接](https://docs.rsshub.app/)
+<kbd>chromium-bundled-2026-12-18</kbd> • [官网链接](https://docs.rsshub.app/)
 
 </td>
 <td width="33%" align="center">
@@ -1365,7 +1365,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🖥️ 简单好用安全的开源交互审计系统
 
-<kbd>3.11.0</kbd> • [官网链接](https://github.com/dushixiang/next-terminal)
+<kbd>3.11.1</kbd> • [官网链接](https://github.com/dushixiang/next-terminal)
 
 </td>
 </tr>
@@ -1654,7 +1654,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🎭 专业的 Web 应用自动化测试环境，支持多浏览器
 
-<kbd>1.66.0-noble</kbd> • [官网链接](https://playwright.dev/)
+<kbd>1.66.1-noble</kbd> • [官网链接](https://playwright.dev/)
 
 </td>
 </tr>
@@ -1671,7 +1671,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 📡 多平台热点推送
 
-<kbd>6.12.0</kbd> • [官网链接](https://github.com/sansan0/TrendRadar)
+<kbd>6.13.0</kbd> • [官网链接](https://github.com/sansan0/TrendRadar)
 
 </td>
 <td width="33%" align="center">
@@ -1796,7 +1796,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🐳 轻量化 docker 可视化管理面板
 
-<kbd>1.11.3</kbd> • [官网链接](https://dpanel.cc/)
+<kbd>1.11.4</kbd> • [官网链接](https://dpanel.cc/)
 
 </td>
 <td width="33%" align="center">
@@ -1808,7 +1808,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🤖 把 issue 指派给 AI Agent 的自托管协作工作台
 
-<kbd>0.16.1</kbd> • [官网链接](https://github.com/multica-ai/multica)
+<kbd>0.17.0</kbd> • [官网链接](https://github.com/multica-ai/multica)
 
 </td>
 <td width="33%" align="center">
