@@ -265,7 +265,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔍 开源无广告元搜索引擎，保护隐私无追踪，支持自建部署
 
-<kbd>2026.12.18-d370bd309</kbd> • [官网链接](https://docs.searxng.org/)
+<kbd>2026.12.19-d32e8c0b9</kbd> • [官网链接](https://docs.searxng.org/)
 
 </td>
 <td width="33%" align="center">
@@ -306,7 +306,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔧 使用OpenAI格式统一调用所有LLM API，支持多种云服务商
 
-<kbd>1.114.1</kbd> • [官网链接](https://github.com/BerriAI/litellm)
+<kbd>1.114.2</kbd> • [官网链接](https://github.com/BerriAI/litellm)
 
 </td>
 <td width="33%" align="center">
@@ -376,7 +376,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 多 Agent 统一 AI 网关，任意模型给任意 AI 编程工具，支持复用订阅账号
 
-<kbd>0.1.6700</kbd> • [官网链接](https://usemagpie.ai)
+<kbd>0.1.6836</kbd> • [官网链接](https://usemagpie.ai)
 
 </td>
 </tr>
@@ -598,7 +598,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔌 MCP 服务器统一管理中心
 
-<kbd>1.3.15</kbd> • [官网链接](https://docs.mcphub.app)
+<kbd>1.4.0</kbd> • [官网链接](https://docs.mcphub.app)
 
 </td>
 <td width="33%" align="center">
@@ -1058,7 +1058,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🧡 万物皆可 RSS，开源自托管 RSS 内容聚合器，内置 Redis 缓存
 
-<kbd>chromium-bundled-2026-12-18</kbd> • [官网链接](https://docs.rsshub.app/)
+<kbd>chromium-bundled-2026-12-19</kbd> • [官网链接](https://docs.rsshub.app/)
 
 </td>
 <td width="33%" align="center">
@@ -1738,7 +1738,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🔄 监控Docker基础镜像自动更新
 
-<kbd>9.10.1</kbd> • [官网链接](https://github.com/sergi0g/cup/)
+<kbd>9.11.0</kbd> • [官网链接](https://github.com/sergi0g/cup/)
 
 </td>
 </tr>
