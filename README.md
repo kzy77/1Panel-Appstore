@@ -130,7 +130,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 💬 开源 AI 智能体协作平台（服务端数据库版）
 
-<kbd>2.3.10</kbd> • [官网链接](https://github.com/lobehub/lobehub)
+<kbd>2.3.11</kbd> • [官网链接](https://github.com/lobehub/lobehub)
 
 </td>
 <td width="33%" align="center">
@@ -154,7 +154,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 强大的AI提示词优化工具，支持多种主流大语言模型
 
-<kbd>2.19.1</kbd> • [官网链接](https://github.com/arch3rPro/Prompt-Optimizer)
+<kbd>2.19.2</kbd> • [官网链接](https://github.com/arch3rPro/Prompt-Optimizer)
 
 </td>
 </tr>
@@ -224,7 +224,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔍 模型上下文协议调试工具，支持MCP服务器测试与开发
 
-<kbd>2.19.0</kbd> • [官网链接](https://github.com/modelcontextprotocol/inspector)
+<kbd>2.20.0</kbd> • [官网链接](https://github.com/modelcontextprotocol/inspector)
 
 </td>
 <td width="33%" align="center">
@@ -265,7 +265,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔍 开源无广告元搜索引擎，保护隐私无追踪，支持自建部署
 
-<kbd>2026.12.19-d32e8c0b9</kbd> • [官网链接](https://docs.searxng.org/)
+<kbd>2026.12.20-7338ddb46</kbd> • [官网链接](https://docs.searxng.org/)
 
 </td>
 <td width="33%" align="center">
@@ -376,7 +376,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 多 Agent 统一 AI 网关，任意模型给任意 AI 编程工具，支持复用订阅账号
 
-<kbd>0.1.6836</kbd> • [官网链接](https://usemagpie.ai)
+<kbd>0.1.6953</kbd> • [官网链接](https://usemagpie.ai)
 
 </td>
 </tr>
@@ -446,7 +446,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔗 AI CLI/OAuth 账号代理 API 服务
 
-<kbd>8.1.24</kbd> • [官网链接](https://github.com/router-for-me/CLIProxyAPI)
+<kbd>8.1.33</kbd> • [官网链接](https://github.com/router-for-me/CLIProxyAPI)
 
 </td>
 <td width="33%" align="center">
@@ -528,7 +528,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔗 智能 AI API 代理中转服务平台
 
-<kbd>0.9.8</kbd> • [官网链接](https://github.com/ding113/claude-code-hub)
+<kbd>0.10.1</kbd> • [官网链接](https://github.com/ding113/claude-code-hub)
 
 </td>
 <td width="33%" align="center">
@@ -610,7 +610,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🎭 提供浏览器自动化功能的 MCP 服务器
 
-<kbd>0.0.87</kbd> • [官网链接](https://github.com/microsoft/playwright-mcp)
+<kbd>0.0.88</kbd> • [官网链接](https://github.com/microsoft/playwright-mcp)
 
 </td>
 <td width="33%" align="center">
@@ -1058,7 +1058,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🧡 万物皆可 RSS，开源自托管 RSS 内容聚合器，内置 Redis 缓存
 
-<kbd>chromium-bundled-2026-12-19</kbd> • [官网链接](https://docs.rsshub.app/)
+<kbd>chromium-bundled-2026-12-20</kbd> • [官网链接](https://docs.rsshub.app/)
 
 </td>
 <td width="33%" align="center">
@@ -1209,7 +1209,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🌐 开源 IP 与网络检测工具箱，支持 IP 信息、DNS 泄露、测速、延迟、MTR、Whois 等检测
 
-<kbd>8.3.0</kbd> • [官网链接](https://ipcheck.ing)
+<kbd>8.4.0</kbd> • [官网链接](https://ipcheck.ing)
 
 </td>
 </tr>
@@ -1310,7 +1310,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🎵 LX Music 数据同步服务器与 Web 播放器
 
-<kbd>2.2.1</kbd> • [官网链接](https://xcq0607.github.io/lxserver/)
+<kbd>2.2.2</kbd> • [官网链接](https://xcq0607.github.io/lxserver/)
 
 </td>
 <td width="33%" align="center">
@@ -1341,7 +1341,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 📊 开源轻量易用的服务器监控运维工具
 
-<kbd>2.12.2</kbd> • [官网链接](https://github.com/naiba/nezha/)
+<kbd>2.12.4</kbd> • [官网链接](https://github.com/naiba/nezha/)
 
 </td>
 <td width="33%" align="center">
@@ -1382,7 +1382,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 📈 Linux性能实时监测工具，全方位性能监控
 
-<kbd>2.13.0</kbd> • [官网链接](https://github.com/netdata/netdata)
+<kbd>2.13.1</kbd> • [官网链接](https://github.com/netdata/netdata)
 
 </td>
 <td width="33%" align="center">
@@ -1423,7 +1423,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 📊 开源 all-in-one 数据洞察中心，集成网站分析、服务监控、服务器状态监控
 
-<kbd>2.2.5</kbd> • [官网链接](https://tianji.msgbyte.com/)
+<kbd>2.2.6</kbd> • [官网链接](https://tianji.msgbyte.com/)
 
 </td>
 <td width="33%" align="center">
@@ -1466,7 +1466,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🔄 跨平台P2P文件同步和分享工具
 
-<kbd>3.1.2.1076-1-ls270</kbd> • [官网链接](https://www.resilio.com/sync/)
+<kbd>3.1.2.1076-1-ls271</kbd> • [官网链接](https://www.resilio.com/sync/)
 
 </td>
 <td width="33%" align="center">
@@ -1478,7 +1478,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🔄 多AdGuardHome实例间配置同步工具
 
-<kbd>0.10.2</kbd> • [官网链接](https://github.com/bakito/adguardhome-sync)
+<kbd>0.10.3</kbd> • [官网链接](https://github.com/bakito/adguardhome-sync)
 
 </td>
 <td width="33%" align="center">
@@ -1548,7 +1548,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 📺 动漫自动订阅与下载工具，支持多平台和主流下载器，适合NAS自动追番
 
-<kbd>4.0.1</kbd> • [官网链接](https://github.com/wushuo894/ani-rss)
+<kbd>4.1.0</kbd> • [官网链接](https://github.com/wushuo894/ani-rss)
 
 </td>
 <td width="33%" align="center">
@@ -1695,7 +1695,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🔔 注重隐私、免费开源的 iOS 推送通知服务
 
-<kbd>2.4.0</kbd> • [官网链接](https://github.com/Finb/bark-server)
+<kbd>2.4.1</kbd> • [官网链接](https://github.com/Finb/bark-server)
 
 </td>
 </tr>
@@ -1779,7 +1779,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🧙‍♂️ 现代化开源Docker管理Web面板
 
-<kbd>3.3.1</kbd> • [官网链接](https://arcane.ofkm.dev/)
+<kbd>3.4.2</kbd> • [官网链接](https://arcane.ofkm.dev/)
 
 </td>
 </tr>
