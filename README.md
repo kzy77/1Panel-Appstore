@@ -265,7 +265,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔍 开源无广告元搜索引擎，保护隐私无追踪，支持自建部署
 
-<kbd>2026.12.22-3d7dbb6a3</kbd> • [官网链接](https://docs.searxng.org/)
+<kbd>2026.12.23-83df62b08</kbd> • [官网链接](https://docs.searxng.org/)
 
 </td>
 <td width="33%" align="center">
@@ -306,7 +306,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔧 使用OpenAI格式统一调用所有LLM API，支持多种云服务商
 
-<kbd>1.114.2</kbd> • [官网链接](https://github.com/BerriAI/litellm)
+<kbd>1.115.0</kbd> • [官网链接](https://github.com/BerriAI/litellm)
 
 </td>
 <td width="33%" align="center">
@@ -318,7 +318,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔄 n8n汉化版，具有原生AI能力的Fair-code工作流自动化平台
 
-<kbd>3.8.0</kbd> • [官网链接](https://n8n.io/)
+<kbd>3.8.1</kbd> • [官网链接](https://n8n.io/)
 
 </td>
 </tr>
@@ -376,7 +376,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 多 Agent 统一 AI 网关，任意模型给任意 AI 编程工具，支持复用订阅账号
 
-<kbd>0.1.7119</kbd> • [官网链接](https://usemagpie.ai)
+<kbd>0.1.7284</kbd> • [官网链接](https://usemagpie.ai)
 
 </td>
 </tr>
@@ -850,7 +850,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 免费的GPT-4和其他大语言模型API接口
 
-<kbd>9.2.8-sandbox-desktop</kbd> • [官网链接](https://github.com/xtekky/gpt4free)
+<kbd>9.2.14-armv7</kbd> • [官网链接](https://github.com/xtekky/gpt4free)
 
 </td>
 <td width="33%" align="center">
@@ -1058,7 +1058,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🧡 万物皆可 RSS，开源自托管 RSS 内容聚合器，内置 Redis 缓存
 
-<kbd>chromium-bundled-2026-12-22</kbd> • [官网链接](https://docs.rsshub.app/)
+<kbd>chromium-bundled-2026-12-23</kbd> • [官网链接](https://docs.rsshub.app/)
 
 </td>
 <td width="33%" align="center">
@@ -1101,7 +1101,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🌐 简单安全去中心化的内网穿透 VPN 组网方案
 
-<kbd>2.7.1</kbd> • [官网链接](https://github.com/EasyTier/Easytier)
+<kbd>2.7.2</kbd> • [官网链接](https://github.com/EasyTier/Easytier)
 
 </td>
 <td width="33%" align="center">
@@ -1808,7 +1808,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🤖 把 issue 指派给 AI Agent 的自托管协作工作台
 
-<kbd>0.17.1</kbd> • [官网链接](https://github.com/multica-ai/multica)
+<kbd>0.17.2</kbd> • [官网链接](https://github.com/multica-ai/multica)
 
 </td>
 <td width="33%" align="center">
