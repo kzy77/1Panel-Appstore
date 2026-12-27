@@ -130,7 +130,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 💬 开源 AI 智能体协作平台（服务端数据库版）
 
-<kbd>2.3.11</kbd> • [官网链接](https://github.com/lobehub/lobehub)
+<kbd>2.3.12</kbd> • [官网链接](https://github.com/lobehub/lobehub)
 
 </td>
 <td width="33%" align="center">
@@ -265,7 +265,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🔍 开源无广告元搜索引擎，保护隐私无追踪，支持自建部署
 
-<kbd>2026.12.25-9d6818d9a</kbd> • [官网链接](https://docs.searxng.org/)
+<kbd>2026.12.26-34c191342</kbd> • [官网链接](https://docs.searxng.org/)
 
 </td>
 <td width="33%" align="center">
@@ -376,7 +376,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 多 Agent 统一 AI 网关，任意模型给任意 AI 编程工具，支持复用订阅账号
 
-<kbd>0.1.7691</kbd> • [官网链接](https://usemagpie.ai)
+<kbd>0.1.7790</kbd> • [官网链接](https://usemagpie.ai)
 
 </td>
 </tr>
@@ -850,7 +850,7 @@ docker run -d --name=nginx -p 80:80 nginx:latest
 
 🚀 免费的GPT-4和其他大语言模型API接口
 
-<kbd>9.3.0-sandbox-desktop</kbd> • [官网链接](https://github.com/xtekky/gpt4free)
+<kbd>9.3.1-sandbox-desktop</kbd> • [官网链接](https://github.com/xtekky/gpt4free)
 
 </td>
 <td width="33%" align="center">
@@ -1058,7 +1058,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🧡 万物皆可 RSS，开源自托管 RSS 内容聚合器，内置 Redis 缓存
 
-<kbd>chromium-bundled-2026-12-25</kbd> • [官网链接](https://docs.rsshub.app/)
+<kbd>chromium-bundled-2026-12-26</kbd> • [官网链接](https://docs.rsshub.app/)
 
 </td>
 <td width="33%" align="center">
@@ -1341,7 +1341,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 📊 开源轻量易用的服务器监控运维工具
 
-<kbd>2.13.0</kbd> • [官网链接](https://github.com/naiba/nezha/)
+<kbd>2.14.0</kbd> • [官网链接](https://github.com/naiba/nezha/)
 
 </td>
 <td width="33%" align="center">
@@ -1738,7 +1738,7 @@ AI驱动的开源代码知识库与文档协作平台，支持多模型、多数
 
 🔄 监控Docker基础镜像自动更新
 
-<kbd>9.11.0</kbd> • [官网链接](https://github.com/sergi0g/cup/)
+<kbd>9.12.0</kbd> • [官网链接](https://github.com/sergi0g/cup/)
 
 </td>
 </tr>
